@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "bigsearch": {
+      "type": "http",
+      "url": "https://localhost-fe972e8b.deco.host/mcp"
+    }
+  }
+}
